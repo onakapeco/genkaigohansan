@@ -6,9 +6,9 @@
 
 ユーザー指定により、リポジトリ名を `genkaigohansan` に変更。
 
-- 現在の公開先: https://yuri29peko.github.io/genkaigohansan/
-- 現在のリポジトリ: https://github.com/yuri29peko/genkaigohansan
-- 希望する先頭名 `onakapeco` は、対応するGitHubアカウント・組織、または独自ドメインの準備待ち。既存アカウント名は変更していない。
+- 現在の公開先: https://onakapeco.github.io/genkaigohansan/
+- 現在のリポジトリ: https://github.com/onakapeco/genkaigohansan
+- ユーザーの明示的な指定に従い、GitHubユーザー名を `yuri29peko` から `onakapeco` に変更。設定画面の完了表示とAPIのlogin応答で確認。ローカルのGitリモートも更新。
 - 以下の初回公開記録は、変更前の履歴として保持。
 
 ## GitHub Pagesの公開確認

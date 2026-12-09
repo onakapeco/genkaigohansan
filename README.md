@@ -2,7 +2,7 @@
 
 元ページ: https://lit.link/genkai_gohansan
 
-公開先: https://yuri29peko.github.io/genkaigohansan/
+公開先: https://onakapeco.github.io/genkaigohansan/
 
 独立レビューは [コア再現AAA](docs/quality-review.md)。[公開・ZIP検証記録](docs/deployment-verification.md) も同梱しています。
 
