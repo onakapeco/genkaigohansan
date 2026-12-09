@@ -3,8 +3,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 import re
+import sys
 
-ROOT = Path(__file__).resolve().parents[1] / 'site'
+ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / 'site'
 
 
 class Page(HTMLParser):
