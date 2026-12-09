@@ -1,0 +1,104 @@
+[
+  {
+    "path": "index.html",
+    "status": 200,
+    "match": true,
+    "sha256": "b9269e1a8111c9c69593607a6ff18e0d494818dd2412c91fde7e999a1ed16e6c"
+  },
+  {
+    "path": "styles.css",
+    "status": 200,
+    "match": true,
+    "sha256": "fe9d833e339a170776a6989b804cd5977bd754882ea71ba435b8cdbaa9dae485"
+  },
+  {
+    "path": "script.js",
+    "status": 200,
+    "match": true,
+    "sha256": "7e112d6cee10b414e883f1a1a0ba061546e4ace7f5ed98dfc5bda71e7c47d0b1"
+  },
+  {
+    "path": "assets/litlink-footer.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "5eb9f8af319273896abb8cfdf49d825c5fad36ffaf05221d41b6341481453b08"
+  },
+  {
+    "path": "assets/profile.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "6ae5dbc8056769a199bf4669121215db8d751d95f9c0cfb407b4c63265af6cdb"
+  },
+  {
+    "path": "assets/user.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "616d7cef17f44d74baf2fdc54d910f8945a018673ca8ef21aebb88d1d6ff7921"
+  },
+  {
+    "path": "assets/instagram.png",
+    "status": 200,
+    "match": true,
+    "sha256": "17217a174eee0e380fe956ca2bb9855debfcc93a83d656b10450ac91d749eeb0"
+  },
+  {
+    "path": "assets/x.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "c9e259821ab5993bad52200f6ae3f7856353a766f69b2b64f1d0a9c937a41635"
+  },
+  {
+    "path": "assets/mail.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "9c17fab8468b1a0854098997741ba301997426e6d47d8557d9969cd30c7c0150"
+  },
+  {
+    "path": "assets/litlink.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "0e314434dfb911eea1a6a83ab3914c678cdd65162a38fe287d44b98f81d97415"
+  },
+  {
+    "path": "assets/NotoSansJP-OFL.txt",
+    "status": 200,
+    "match": true,
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  },
+  {
+    "path": "assets/noto-sans-jp-700.ttf",
+    "status": 200,
+    "match": true,
+    "sha256": "699a599cdcb7b9d9cab2b9d2e211920464cad5f7e4db2feda8e1ff9dc3669b49"
+  },
+  {
+    "path": "assets/youtube.png",
+    "status": 200,
+    "match": true,
+    "sha256": "3e05bf40851c8e34d10c29dec259f0b6f9fd8e067d834e69bf15dde0359f3bc5"
+  },
+  {
+    "path": "assets/share.svg",
+    "status": 200,
+    "match": true,
+    "sha256": "cdd9c8963f42afb806d1f263f0a9a6a95f663e54469793f15fbaa8097a98c4b8"
+  },
+  {
+    "path": "assets/background.webp",
+    "status": 200,
+    "match": true,
+    "sha256": "cc3ad9d5929bb3a8bf6dad7221a39bbe0e39cf0c6d9fadf29643ad61203e2667"
+  },
+  {
+    "path": "assets/noto-sans-jp-400.ttf",
+    "status": 200,
+    "match": true,
+    "sha256": "9dcd5cc85c1fa2cbc2ecb4d48fb110d8058c99e4d4f09ae6f16f3e8f3c604b69"
+  },
+  {
+    "path": "vendor/qrcode.js",
+    "status": 200,
+    "match": true,
+    "sha256": "79ec86f82856005b1c887905cfccfcfbec3821ca61c7fd5a952faa5f778f791c"
+  }
+]

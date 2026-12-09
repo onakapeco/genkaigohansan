@@ -4,6 +4,8 @@
 
 公開先: https://yuri29peko.github.io/genkai-gohansan/
 
+独立レビューは [コア再現AAA](docs/quality-review.md)。[公開・ZIP検証記録](docs/deployment-verification.md) も同梱しています。
+
 2026年12月9日に元ページを確認し、スマートフォンとPCの画面を基準に再現した静的サイトです。既存の英語ゲームとは別のプロジェクトです。
 
 ## FTPへの配置
