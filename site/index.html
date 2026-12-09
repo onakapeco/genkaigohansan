@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2329">
+  <meta name="description" content="限界社会人の集い。24歳、都内限界ボロボロ社会人。みんなで社会人同士傷を舐め合う配信やってます。">
+  <meta property="og:title" content="限界ごはんさん｜限界社会人の集い">
+  <meta property="og:description" content="限界ごはんさんのInstagram・YouTube・Xと、転職相談のリンク。">
+  <meta property="og:type" content="website">
+  <title>限界ごはんさん｜限界社会人の集い</title>
+  <link rel="icon" href="./assets/profile.webp" type="image/webp">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./vendor/qrcode.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="background" aria-hidden="true"></div>
+  <div class="page">
+    <div class="tools" aria-label="ページの操作">
+      <button class="tool share" id="share-button" aria-label="プロフィールを共有する" aria-haspopup="dialog"><img src="./assets/share.svg" width="19" height="24" alt=""></button>
+      <a class="tool account" href="https://lit.link/" target="_blank" rel="noopener noreferrer" aria-label="lit.linkで新規登録・ログイン"><img src="./assets/user.svg" width="20" height="21" alt=""></a>
+    </div>
+    <main>
+      <header class="profile">
+        <a class="brand" href="https://lit.link/?utm_source=lit.link_top&amp;utm_medium=logo&amp;utm_campaign=click" target="_blank" rel="noopener noreferrer" aria-label="lit.link"><img src="./assets/litlink.svg" width="76" height="20" alt="lit.link"></a>
+        <div class="avatar"><img src="./assets/profile.webp" width="176" height="176" alt="限界ごはんさんのプロフィール写真"></div>
+        <h1>︎︎限界ごはんさん</h1>
+        <p class="tagline">限界社会人の集い</p>
+        <div class="socials"><a href="https://x.com/oojpo__" target="_blank" rel="noopener noreferrer" aria-label="限界ごはんさんのX"><img src="./assets/x.svg" width="36" height="36" alt="X"></a></div>
+      </header>
+      <p class="description">24歳、都内限界ボロボロ社会人<br>みんなで社会人同士傷を舐め合う配信やってます。</p>
+      <nav class="links" aria-label="SNS・おすすめリンク">
+        <a class="link-card" href="https://www.instagram.com/genkai_gohansan?srtk=ZXlmaW8wN3gya3Fq&amp;utm_source=qr/" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon"><img src="./assets/instagram.png" width="80" height="80" alt=""></span><span class="link-copy"><span class="link-title">限界ご飯さんのインスタ</span></span>
+        </a>
+        <a class="link-card" href="https://www.youtube.com/@genkai_gohansan" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon"><img src="./assets/youtube.png" width="80" height="80" alt=""></span><span class="link-copy"><span class="link-title">限界ごはんさんのYouTube</span></span>
+        </a>
+        <a class="link-card" href="https://maemukicareer.jp/register/2bxi/8ss9" target="_blank" rel="noopener noreferrer">
+          <span class="link-icon"><img src="./assets/mail.svg" width="40" height="40" alt=""></span><span class="link-copy"><span class="link-title">転職関係詳しい友達</span><span class="link-description">リア友です爆笑、私も相談なう</span></span>
+        </a>
+      </nav>
+    </main>
+    <footer>
+      <a class="footer-brand" href="https://lit.link/?utm_source=lit.link&amp;utm_medium=button&amp;utm_campaign=lit.link_bottom_2" target="_blank" rel="noopener noreferrer" aria-label="lit.link"><img src="./assets/litlink-footer.svg" width="80" height="19" alt="lit.link"></a>
+      <p><a href="https://lit.link/?utm_source=lit.link&amp;utm_medium=button&amp;utm_campaign=lit.link_bottom_2" target="_blank" rel="noopener noreferrer">Created by lit.link</a></p>
+      <small>©︎lit.link All Rights Reserved</small>
+    </footer>
+  </div>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <button class="close-dialog" aria-label="閉じる" autofocus>×</button>
+    <h2 id="share-title">プロフィールを共有</h2>
+    <img class="share-avatar" src="./assets/profile.webp" width="64" height="64" alt="">
+    <p>限界ごはんさん</p>
+    <div id="qr-code" role="img" aria-label="このページのQRコード"></div>
+    <label for="share-url">ページのURL</label>
+    <input id="share-url" type="url" readonly>
+    <button class="copy-button" id="copy-button">URLをコピー</button>
+    <button class="native-share" id="native-share" hidden>ほかのアプリで共有</button>
+    <p class="status" id="share-status" role="status"></p>
+  </dialog>
+</body>
+</html>

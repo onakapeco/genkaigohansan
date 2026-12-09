@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://prd.resource-api.lit.link/v1/images/resized?image_url=images/creators/fbcc1295-0c82-49d0-9cdd-e16617ee53ef/icons/86e5f9e2-68f2-46b4-b934-972f0a7475b6.png&width=176",
+    "id": "8dbd2ff766a85492"
+  },
+  {
+    "url": "https://prd.resource-api.lit.link/v1/images/resized?image_url=images/icon-image/medium/instagram.png&width=80",
+    "id": "614701f7f8a7f83a"
+  },
+  {
+    "url": "https://prd.resource-api.lit.link/v1/images/resized?image_url=images/icon-image/medium/youtube.png&width=80",
+    "id": "22d63564a2aa374d"
+  }
+]
