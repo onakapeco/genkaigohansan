@@ -2,7 +2,7 @@
 
 元ページ: https://lit.link/genkai_gohansan
 
-公開先: https://yuri29peko.github.io/genkai-gohansan/
+公開先: https://yuri29peko.github.io/genkaigohansan/
 
 独立レビューは [コア再現AAA](docs/quality-review.md)。[公開・ZIP検証記録](docs/deployment-verification.md) も同梱しています。
 
@@ -10,7 +10,7 @@
 
 ## FTPへの配置
 
-`genkai-gohansan-ftp.zip`を展開し、**index.html、styles.css、script.js、assets/、vendor/を同じ階層のまま**公開先フォルダにアップロードしてください。`site/`フォルダの中身が配信対象です。
+`genkaigohansan-ftp.zip`を展開し、**index.html、styles.css、script.js、assets/、vendor/を同じ階層のまま**公開先フォルダにアップロードしてください。`site/`フォルダの中身が配信対象です。
 
 - PHP、Node.js、データベース、ビルド、APIキーは不要です。
 - ドメイン直下・サブフォルダのどちらでも動きます。アセットは相対パスです。

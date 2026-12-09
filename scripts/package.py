@@ -13,7 +13,7 @@ subprocess.run([sys.executable, str(ROOT / 'scripts/verify.py')], check=True)
 archives = []
 
 for kind in ('ftp', 'source'):
-    archive = OUTPUT / f'genkai-gohansan-{kind}.zip'
+    archive = OUTPUT / f'genkaigohansan-{kind}.zip'
     base = ROOT / 'site' if kind == 'ftp' else ROOT
     with ZipFile(archive, 'w', ZIP_DEFLATED) as zipped:
         for file in sorted(base.rglob('*')):
