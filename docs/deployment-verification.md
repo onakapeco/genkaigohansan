@@ -4,12 +4,24 @@
 
 ## URL名の変更
 
+2026-12-10（日本時間）。
+
 ユーザー指定により、リポジトリ名を `genkaigohansan` に変更。
 
 - 現在の公開先: https://onakapeco.github.io/genkaigohansan/
 - 現在のリポジトリ: https://github.com/onakapeco/genkaigohansan
 - ユーザーの明示的な指定に従い、GitHubユーザー名を `yuri29peko` から `onakapeco` に変更。設定画面の完了表示とAPIのlogin応答で確認。ローカルのGitリモートも更新。
 - 以下の初回公開記録は、変更前の履歴として保持。
+
+### 変更後の確認
+
+- GitHub設定画面に「アカウント名が変更されました」と表示。GitHub CLIの `/user` APIが `onakapeco` を返すことも確認。
+- プロフィールページ `https://onakapeco.github.io/genkaigohansan/` はHTTP 200、ブラウザ表示・画像読込み・共有QRの新URLへの追従を確認。
+- 既存の英語ゲーム `https://onakapeco.github.io/a/` もHTTP 200、ブラウザでタイトル画面を確認。
+- 2つのローカルGitリモートを新しいownerへ更新。両プロジェクトの現在の公開先案内も更新。
+- 新しい配信URLとファイルの一致は `reference/deployed-files-onakapeco.json`、画面は `reference/published-onakapeco.jpg` に記録。
+- ZIP名を `genkaigohansan-ftp.zip`、`genkaigohansan-source.zip` に変更。初回公開欄の旧名は履歴。
+- 再公開Actions成功: https://github.com/onakapeco/genkaigohansan/actions/runs/48436133552 。英語ゲームも https://github.com/onakapeco/a/actions/runs/48426318457 で成功。
 
 ## GitHub Pagesの公開確認
 
